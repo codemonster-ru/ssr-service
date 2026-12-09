@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "projectName": "SSR Service",
+  "profile": "core",
+  "documents": [
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "docs/engineering.md"
+  ]
+}

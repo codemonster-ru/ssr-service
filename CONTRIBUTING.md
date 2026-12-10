@@ -9,12 +9,12 @@ From the repository root, run the development checks before opening a pull reque
 
 ```bash
 npm ci
+npm install --prefix playgrounds/vue
 npm run test:ci
 npm run build
 ```
 
-Use a short English commit subject starting with an imperative verb, for example
-`Fix package initialization`. Follow the [CodeMonster commit style](https://github.com/codemonster-ru/.github/blob/main/COMMIT_STYLE.md).
+Follow the [CodeMonster commit style](https://github.com/codemonster-ru/.github/blob/main/COMMIT_STYLE.md).
 Include the checks you ran in the pull request description.
 
 ## Release through a pull request

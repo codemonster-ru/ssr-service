@@ -14,4 +14,4 @@ Obtain the applicable [commit subject check](../.github/workflows/commit-subject
 
 ## Release authority
 
-Follow [CONTRIBUTING.md](../CONTRIBUTING.md) and [SECURITY.md](../SECURITY.md). The [release workflow](../.github/workflows/release.yml) starts from a matching `v*` tag on a commit reachable from `main` and publishes with npm provenance. Configuration pull requests leave package versions, release workflows and release tags untouched.
+Follow [CONTRIBUTING.md](../CONTRIBUTING.md) and [SECURITY.md](../SECURITY.md). The [release workflow](../.github/workflows/release.yml) starts when a tag matching `v*.*.*` is pushed. It verifies that the tag is `v` followed by the package version and points to a commit reachable from `main` before publishing with npm provenance. Configuration pull requests leave package versions, release workflows and release tags untouched.

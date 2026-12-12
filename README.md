@@ -14,7 +14,13 @@ npm install @codemonster-ru/ssr-service
 npx ssr server --serverEntry ./dist/server/entry-server.js
 ```
 
-The server defaults to port `3001`. The `POST /render` request body contains `component` and `props`.
+The HTTP server defaults to port `3001` and uses Node.js's wildcard bind (`::` where available,
+otherwise `0.0.0.0`) to support local clients and container networks. Startup reports the actual
+bound address and port. Use a reachable host name or address in clients, such as `127.0.0.1` on the
+same host or the service name on a container network. Keep the renderer on a trusted network and
+restrict access through the host firewall or container port mapping as appropriate.
+
+The `POST /render` request body contains `component` and `props`.
 Use a component identifier recognized by your server entry. The `ssr render` command reads the same
 JSON from standard input and writes HTML to standard output.
 

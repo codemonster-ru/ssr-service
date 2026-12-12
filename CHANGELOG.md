@@ -7,6 +7,12 @@ and this project uses [Semantic Versioning](https://semver.org/lang/en/).
 
 ## [Unreleased]
 
+## [1.1.4] - 2026-12-12
+
+### Fixed
+
+- Report the bound address and port for both HTTP entry points while preserving the existing wildcard binding.
+
 ## [1.1.3] - 2026-11-27
 
 ### Security

@@ -4,6 +4,7 @@ import { hideBin } from 'yargs/helpers';
 import express from 'express';
 import { loadConfig } from '../config.js';
 import { render } from '../render.js';
+import { listen } from '../listen.js';
 import fs from 'fs';
 
 const addCommonOptions = (y: any) =>
@@ -42,9 +43,10 @@ yargs(hideBin(process.argv))
                 res.status(500).send({ error: err.message });
             }
         });
-        app.listen(cfg.PORT, () => {
+        listen(app, cfg.PORT, address => {
             console.log('✅ SSR server started with config:');
             console.log(cfg);
+            console.log(`SSR server listening on ${address}`);
         });
     })
     .command('render', 'Renders the component via stdin/stdout', addCommonOptions, async argv => {

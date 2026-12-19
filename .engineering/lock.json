@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2.0.0",
-  "commit": "c65e42fcb77d76ae1e421de62775dff187b65ad3",
-  "sourceDigest": "85f90ab257f19e7523796a4285a94c43b180a47136af26f182ee343f40eef274",
+  "version": "2.1.0",
+  "commit": "2aa64f5fb480516cf102fc47a1c4ef0f6516b47a",
+  "sourceDigest": "391fcd1c7d203a7e7210b0fc67ac91c5ffcdb902f8a613b64e7aede8e0bfbc3a",
   "profile": "core",
   "files": {
     ".agents/skills/codemonster-engineering/SKILL.md": "5fd5d58388cca20545d0e376b2bc22d7634a909cd61f80e0bb598c2ed7de93ce",
@@ -16,7 +16,7 @@
     ".codex/agents/software_architect.toml": "51657e14bcfe488e51cf85f5ec1d616320481df223ae9b6b99471076fddb7138",
     ".codex/agents/technical_writer.toml": "2267b9f378a5c902e5b78a5ccb2735789cfecc437cccaa0fddfe9c30ab0da6a9",
     ".codex/config.toml": "38d6e8fc1d3a90630a0bf7da4ce001f308a8373d96167745335b4bc94537aa5f",
-    ".engineering/workflow.md": "0ab093d416c69e1094e64b61eff0e75500d8bd38d652f1e0896c3827ab68ea64",
+    ".engineering/workflow.md": "b2f72e40c9bf60b2d83d5c6d1739e520607d661ffdb1aa9e3b34e94b46e5a11f",
     "AGENTS.md": "fa330822b946d92da2e81fde6ec81a1087e71de4f96e406fa6ccff7910501de1"
   }
 }

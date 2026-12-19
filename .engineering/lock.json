@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "version": "1.6.1",
-  "commit": "28d1cef57a08505e222a6e38d770b10f6b454e48",
-  "sourceDigest": "f82872056fc995d3830538d5abbac968a7092d56a8b9b46004d11f186a5c4dba",
+  "version": "2.0.0",
+  "commit": "c65e42fcb77d76ae1e421de62775dff187b65ad3",
+  "sourceDigest": "85f90ab257f19e7523796a4285a94c43b180a47136af26f182ee343f40eef274",
   "profile": "core",
   "files": {
-    ".agents/skills/codemonster-engineering/SKILL.md": "eb3fbadbf8b25b5fbb3d060709f1042b27bffbd4b70d26429c1f30683e90bab9",
+    ".agents/skills/codemonster-engineering/SKILL.md": "5fd5d58388cca20545d0e376b2bc22d7634a909cd61f80e0bb598c2ed7de93ce",
     ".codex/agents/business_analyst.toml": "e84895ffd93cacb15deb4368a07bfbff572cbd4893a41d379aaac99d02f6bbb0",
     ".codex/agents/code_reviewer.toml": "7a66afafbaf282a5c584838f70f994f68b41d0305126252a72150806c8f2df0c",
     ".codex/agents/devops_engineer.toml": "40c0c2903105b4c138e984ccc5579552857fbac1b701f72d891e1d181fcba6d9",
@@ -16,7 +16,7 @@
     ".codex/agents/software_architect.toml": "51657e14bcfe488e51cf85f5ec1d616320481df223ae9b6b99471076fddb7138",
     ".codex/agents/technical_writer.toml": "2267b9f378a5c902e5b78a5ccb2735789cfecc437cccaa0fddfe9c30ab0da6a9",
     ".codex/config.toml": "38d6e8fc1d3a90630a0bf7da4ce001f308a8373d96167745335b4bc94537aa5f",
-    ".engineering/workflow.md": "f883194c4b2dd7b4ce35e667e61625303e06a139691ddfb2debc72475dc1d6f3",
-    "AGENTS.md": "63c1bfae56ab8adc5ccb5cdc8c19165df6a993f2de11cbdc56198f70826b21d4"
+    ".engineering/workflow.md": "0ab093d416c69e1094e64b61eff0e75500d8bd38d652f1e0896c3827ab68ea64",
+    "AGENTS.md": "fa330822b946d92da2e81fde6ec81a1087e71de4f96e406fa6ccff7910501de1"
   }
 }

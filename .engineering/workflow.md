@@ -61,7 +61,7 @@ Use the highest mode triggered by the impact. Record the mode, reasons, applicab
 | Mode | When it applies | Required execution and checks | Correction limit |
 | --- | --- | --- | ---: |
 | FAST | Small, low-risk work with bounded impact and a clear outcome. | The orchestrator may implement directly. Run the required targeted checks. | 2 |
-| STANDARD | Ordinary functional work within approved contracts. | Named implementers own production changes. Independent named Code Reviewer and QA Engineer verify the candidate. Add applicable Profile and Project checks. | 3 |
+| STANDARD | Ordinary functional work within approved contracts. | The orchestrator may implement directly when Profile and Project requirements permit. Otherwise, assign a named implementer. Independent named Code Reviewer and QA Engineer verify the candidate. Add applicable Profile and Project checks. | 3 |
 | STRICT | Architecture, security, public contracts, migrations, critical subsystems, release workflow, mandatory gate changes, or formal qualification. | Named implementers own production changes. Independent named Code Reviewer and QA Engineer verify the candidate. Add an independent Security Engineer for affected security controls and every required specialist. | 5 |
 
 Classify accessibility, interactive behavior, and critical CSS by consequences. Any required independent review or specialized check makes FAST ineligible. A small diff still requires review when it affects a consequential contract or control. Apply profile gates by impact in every mode. For design-only work, assign analysis and independent review of the design, and record which implementation and runtime criteria remain untested.
@@ -127,7 +127,7 @@ For large tasks, create commits as independent engineering changes are completed
 
 During autonomous development, prefer opening a pull request when the first complete candidate is available. Open it earlier when needed for collaboration, preserving progress, or following an applicable workflow. Intermediate pushes to a working branch remain allowed. Once a pull request is open, its required CI continues to apply.
 
-An intermediate commit or push may trigger hosted CI. Observe its progress without blocking compatible local work. Wait for the hosted result only at a control point whose action or readiness claim requires it. Report a check as passing only after observing a successful result that applies to the candidate.
+An intermediate commit or push may trigger hosted CI. Observe its progress without blocking compatible local work. Wait for the hosted result only at a control point whose action or readiness claim requires it. For each required check, select the latest observation for the exact checked-out candidate SHA and required execution profile before evaluating status. Report PASS only when that observation is complete and successful. If the latest observation is pending, failed, cancelled, missing, or cannot be identified reliably, an earlier success does not establish PASS.
 
 Inspect the staged diff before committing and include only changes within the commit's responsibility. Preserve unrelated user changes. Modify a user's index only when necessary and authorized. Rewriting user or published history and force pushing require explicit authorization.
 
